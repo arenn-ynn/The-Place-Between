@@ -18,7 +18,7 @@ window.GAME_CONFIG = {
       "Ete du es kardum es uremn amboxj tnov ancar u bacahaytecir bolor gaxtniqnery.",
       "Es shutvanic ei uzum qez senc mi xax nvirei, senc andzrevot, mysterious, with full of secrets in it yk, isk du senc pupsik pupsik ancneir.",
       "Du shat lav es poqr detalner nkatum, thats one of your cute things i love about u",
-      "Apres vor lsum es indz amen angam vor tenc poqr baner es nkatum daje amenachnkatvogh baneri mej arevs."
+      "Apres vor lsum es indz amen angam vor tenc poqr baner es nkatum daje amenachnkatvogh baneri mej arevs.",
       "Thank you for choosing me,i love you, du im taghandn es kyanqs!!!"
     ],
     signature: "Always yours",
